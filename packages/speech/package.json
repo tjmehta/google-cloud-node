@@ -76,7 +76,7 @@
     "node-uuid": "^1.4.7",
     "proxyquire": "^1.7.10",
     "sinon": "^1.17.5",
-    "tmp": "0.0.28"
+    "tmp": "0.2.4"
   },
   "scripts": {
     "publish-module": "node ../../scripts/publish.js speech",
