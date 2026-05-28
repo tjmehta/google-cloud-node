@@ -75,7 +75,7 @@
     "propprop": "^0.3.0",
     "proxyquire": "^1.7.10",
     "request": "^2.70.0",
-    "tmp": "0.0.27"
+    "tmp": "0.2.6"
   },
   "scripts": {
     "publish-module": "node ../../scripts/publish.js storage",
